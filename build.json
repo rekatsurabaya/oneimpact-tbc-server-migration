@@ -1,0 +1,18 @@
+{
+    "android": {
+        "debug": {
+            "keystore": "../duretech.keystore",
+            "storePassword": "duretech",
+            "alias": "duretech",
+            "password" : "duretech",
+            "keystoreType": "jks"
+        },
+        "release": {
+            "keystore": "../duretech.keystore",
+            "storePassword": "duretech",
+            "alias": "duretech",
+            "password" : "duretech",
+            "keystoreType": "jks"
+        }
+    }
+}

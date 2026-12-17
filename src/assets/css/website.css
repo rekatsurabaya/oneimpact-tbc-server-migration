@@ -1,0 +1,1323 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+body{
+    background-image: url(../images/img/BG02-scaled.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.w-fitcontent{
+    width: fit-content !important;
+}
+
+.h-100px{
+    height: 100px !important;
+}
+
+.h-108px{
+    height: 108px !important;
+}
+
+.apptitle{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 35px;
+    font-weight: 800;
+    text-transform: none;
+    line-height: 45px;
+}
+
+.sublinks{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: -1px;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.w-145px{
+    width: 145px;
+}
+
+.btnlinktitle{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    text-transform: none;
+    line-height: 30px;
+}
+
+.linkbtnred{
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    background-color: transparent;
+    background-image: linear-gradient(180deg, #F15E64 31%, #EA2229 100%);
+    border-radius: 10px 10px 10px 10px;
+    padding: 14px 15px 14px 15px;
+    color: #fff !important;
+    text-decoration: none !important;
+    margin-right: 20px !important;
+}
+
+.linkbtnred:last-child{
+    margin-right: 0px;
+}
+
+.w-170px{
+    width: 170px;
+}
+
+.complaintbtntitle{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: none;
+    line-height: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.complaintbtnsubtitle{
+    color: #000;
+    font-family: "Roboto", Sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    text-transform: none;
+    line-height: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.footertext{
+    color: #000000;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.p-4 {
+    padding: 1.5rem!important;
+}
+
+.mx-auto {
+    margin-right: auto!important;
+    margin-left: auto!important;
+}
+
+.p-5 {
+    padding: 3rem!important;
+}
+
+.pt-4 {
+    padding-top: 1.5rem!important;
+}
+
+.mt-0{
+    margin: 0px;
+}
+
+.pt-5 {
+    padding-top: 3rem!important;
+}
+
+.mt-3 {
+    margin-top: 1rem!important;
+}
+
+.pb-5 {
+    padding-bottom: 3rem!important;
+}
+
+.mb-5 {
+    margin-bottom: 3rem!important;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem!important;
+}
+
+.mt-0{
+    margin-top: 0px;
+}
+
+.mb-0 {
+    margin-bottom: 0px !important;
+}
+
+.pt-5 {
+    padding-top: 3rem!important;
+}
+
+.mb-3 {
+    margin-bottom: 1rem!important;
+}
+
+.mt-5 {
+    margin-top: 3rem!important;
+}
+
+.justify-content-center {
+    justify-content: center!important;
+}
+
+.d-flex {
+    display: flex!important;
+}
+
+.headerlogorowdiv img{
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+
+
+@media screen and (max-width: 767px) {
+    .apptitle{
+        font-size: 25px;
+        line-height: 40px;
+    }
+
+    .headerlogorowdiv img{
+        object-fit: contain;
+    }
+
+    .headerlogorowdiv .w-fitcontent{
+        width: 33% !important;
+    }
+
+    .sublinks{
+        font-size: 18px;
+    }
+
+    .linkbtnred{
+        font-size: 14px;
+    line-height: 1.4em;
+    padding: 10px 10px 10px 10px;
+    margin-bottom: 15px !important;
+    }
+
+    .btnlinktitle{
+        font-size: 22px;
+    line-height: 1.3em;
+    margin-bottom: 0px !important;
+    }
+
+    .linkbtnredholder{
+        margin-top: 0px !important;
+        padding-top: 10px !important;
+    }
+
+    .linkbtnredmaindiv{
+        margin-top: 0px !important;
+        padding-top: 0px !important;
+        margin-bottom: 0px !important;
+        padding-bottom: 0px !important;
+    }
+
+    .complaintbtntitle{
+        font-size: 18px;
+        line-height: 18px;
+    }
+
+    .complaintbtnsubtitle{
+        font-size: 14px;
+    }
+
+    .footertext{
+        font-size: 14px;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1100px) {
+    /* .apptitle{
+        font-size: 40px;
+    } */
+}
+
+@media screen and (min-width: 1150px) and (max-width: 1400px) {
+    /* .apptitle{
+        font-size: 50px;
+    } */
+}
+
+.bgimg-none{
+    background-image: none;
+}
+
+#tentangModal button.btn-close i, #feedbackModal  button.btn-close i,
+#panduanModal button.btn-close i{
+    font-size: 30px;
+    color: #fff;
+}
+
+#tentangModal button.btn-close:hover i,
+#feedbackModal button.btn-close:hover i,
+#panduanModal button.btn-close:hover i {
+    color:#F32424;
+}
+
+#tentangModal button.btn-close:hover,
+#feedbackModal button.btn-close:hover,
+#panduanModal button.btn-close:hover
+{
+    background-color: #fff;
+}
+
+#tentangModal button.btn-close,
+#feedbackModal button.btn-close,
+#panduanModal button.btn-close{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    opacity: 1;
+    height: 30px;
+    padding: 0px;
+    width: 30px;
+}
+
+#tentangModal .modal-content,
+#feedbackModal .modal-content,
+#panduanModal .modal-content
+{
+    background:linear-gradient(0deg, rgba(32, 102, 219, 0.6), rgba(32, 102, 219, 0.6)), url("../images/img/BG02-scaled.jpg");
+    background-position: center;
+    background-size: cover;
+    border: none;
+}
+
+#tentangModal .modal-body,
+#feedbackModal .modal-body
+{
+    background-color: rgb(249 251 252 / 50%);
+    padding: 50px;
+}
+
+#tentangModal h2{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+.headingtitle{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.contactdetails{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 14px;
+    line-height: 1.5em;
+    font-weight: 400;
+}
+
+.contacticon{
+    font-size: 25px;
+    color: #fff;
+}
+
+.text-decoration-none{
+    text-decoration: none;
+}
+
+#feedbackModal h2{
+    color: #201A53;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    font-family: inherit;
+    font-weight: 500;
+    line-height: 1.2;
+    font-size: 2rem;
+    font-family: "Roboto";
+}
+
+#feedbackModal label{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.requiredtext{
+    color: #c02b0a;
+    display: inline-block;
+    font-size: 13.008px;
+    padding-left: 0.125em;
+    font-style: italic;
+    font-weight: 400;
+}
+
+#feedbackModal input[type="text"]
+    {
+    border: 1px solid #666;
+    border-radius: 3px;
+    padding: 8px;
+    background-color: #fff;
+}
+
+#feedbackModal .form-check-label{
+    font-size: 15px;
+    font-weight: 300;
+}
+
+#feedbackModal textarea{
+    border: 1px solid #666;
+    border-radius: 3px;
+    padding: 8px;
+}
+
+.btn-redsubmit{
+    background-color: transparent;
+    font-weight: 400;
+    color: #c36;
+    border: 1px solid #c36;
+    padding: 8px 16px;
+    border-radius: 3px;
+}
+
+.btn-redsubmit:hover{
+    background-color: #c36;
+    color: #fff;
+    border: 1px solid #c36;
+}
+
+#panduanModal .modal-body{
+    background-color: #fff;
+    padding: 50px;
+}
+
+#panduanModal .modal-content{
+    padding: 50px;
+}
+
+#panduanModal h2{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 55px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 65px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.pandungsubtitle{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 65px;
+}
+
+.panduantext{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.panduantext a{
+    color: #c36 !important;
+    text-decoration: none !important;
+}
+
+.panduanicon{
+    color: #201A53;
+    font-size: 20px;
+}
+
+.ml-50px{
+    margin-left: 50px !important;
+}
+
+.pdfbtnred{
+    font-weight: 400;
+    font-size: 20px;
+    text-transform: uppercase;
+    padding: 18px 15px;
+}
+
+/* Information page style starts */
+
+.infoimagelink:hover img{
+    transform: scale(1.1,1.1);
+    transition: 0.5s;
+}
+
+.infoimagelink img{
+    transition: 0.5s;
+}
+
+.homelinkredbtn{
+    font-family: "Roboto", Sans-serif;
+    font-weight: 400;
+    background-color: #FF5733;
+    color: #fff !important; 
+    padding: 11px 24px;
+    text-decoration: none !important;
+    border-radius: 3px;
+    font-size: 15px;
+}
+
+.laporinformation .homelinkredbtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
+.pdfobject-container {
+    max-width: 100%;
+	
+	height: 600px;
+	border: 10px solid rgba(0,0,0,.2);
+	margin: 0;
+}
+
+.pdftitle{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 60px;
+}
+
+.pdfname{
+    color: #4a8eff;
+    font-family: "Roboto", Sans-serif;
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.pdfinfo{
+    color: #6c757d;
+    font-family: "Roboto", Sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 0px;
+}
+
+.pdfbtnblue{
+    background-color: #4a8eff;
+    padding: 10px 5px;
+    color: #fff !important;
+    border-radius: 4px;
+    text-decoration: none !important;
+    font-family: "Roboto", Sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.pdfdownloadbtn{
+    text-align: right;
+}
+
+.pdfdetail{
+    padding-left: 40px !important;
+}
+
+.pdfdetailholdermain{
+    border: 1px solid #000;
+    border-radius: 4px;
+    padding: 20px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px !important;
+}
+
+.pr-10px{
+    padding-right: 10px;
+}
+
+.pdfredirectredbtn{
+    font-family: "Roboto", Sans-serif;
+    font-weight: 400;
+    padding: 10px 20px 10px 20px;
+    margin: 20px 0px 10px 0px;
+    display: inline-block;
+    border-radius: 10px;
+    background-color: #FF5733;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.semuainformasi{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: auto;
+}
+
+.pdfredirectblue{
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.pdfdetailholdergrey{
+    background-color: #efefef;
+    padding: 0px 0px 0px 0px;
+    border-radius: 0px;
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.5);
+    padding: 15px;
+}
+
+.bg-white {
+    --bs-bg-opacity: 1;
+    background-color: rgba(var(--bs-white-rgb),var(--bs-bg-opacity))!important;
+}
+
+/* daftar page style starts */
+
+.daftartable thead td{
+    padding: 8px 10px;
+    background-color: #2ca9e0 !important;
+    color: #fff;
+    font-size: 15px;
+    font-family: "Roboto", Sans-serif;
+    font-weight: 300;
+}
+
+.daftartable tbody td{
+    padding: 15px !important;
+    font-size: 15px;
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+}
+
+.daftartable tbody tr:nth-child(even) td{
+    background-color: #FFEAEA !important;
+}
+
+.daftartable tbody tr:hover td{
+    background-color:#c1e4f3 !important;
+}
+
+.daftartablemain{
+    padding: 20px;
+    background-color: #fff;
+}
+
+.daftartable{
+    padding-top: 20px !important;
+    padding-bottom: 10px !important;
+}
+
+table.dataTable.no-footer{
+    border-bottom: none !important;
+}
+
+.dataTables_length, .dataTables_filter,.dataTables_info,.dataTables_paginate{
+    font-size: 13px !important;
+    font-family: "Roboto", Sans-serif;
+    color: rgba(0, 0, 0, 0.54) !important;
+}
+
+.text-right{
+    text-align: right;
+}
+
+.p-20px{
+    padding: 20px;
+}
+
+.clearfilterlink{
+    text-transform: uppercase;
+    color: #2196F3;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.hotlineimgholdermain img{
+    box-shadow: 3px 2px 10px 0px rgba(0,0,0,0.5);
+}
+
+.p1035px{
+    padding: 10px 35px !important;
+}
+
+body{
+    overflow-x: hidden !important;
+}
+
+#tentangModal .modal-body{
+    background-color: rgb(249 251 252 / 50%);
+    padding: 50px;
+}
+
+#tentangModal .MuiDialog-container .MuiPaper-root,#feedbackModal .MuiDialog-container .MuiPaper-root {
+    background: linear-gradient(0deg, rgba(32, 102, 219, 0.6), rgba(32, 102, 219, 0.6)),
+     url(../images/img/BG02-scaled.jpg);
+    background-position: center;
+    background-size: cover;
+    border: none;
+}
+
+.headingtitle {
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.contacticon {
+    font-size: 25px;
+    color: #fff;
+}
+
+.contactdetails {
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+    font-size: 14px;
+    line-height: 1.5em;
+    font-weight: 400;
+    margin-top: 0px;
+}
+
+.modal-close{
+    position: absolute !important;
+    right: 10px;
+    top: 10px;
+    opacity: 1;
+    height: 30px;
+    padding: 0px;
+    width: 30px;
+}
+
+.modal-close svg{
+    font-size: 30px;
+    color: #fff;
+}
+
+#panduanModal .MuiDialogContent-root{
+    background: linear-gradient(0deg, rgba(32, 102, 219, 0.6), rgba(32, 102, 219, 0.6)),
+     url(../images/img/BG02-scaled.jpg);
+    background-position: center;
+    background-size: cover;
+    border: none;
+    padding: 50px;
+}
+
+#panduanModal .modal-body {
+    background-color: #fff;
+    padding: 50px;
+}
+
+/* #feedbackModal .modal-body {
+    background-color: #fff;
+    padding: 50px;
+} */
+
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.mt-5 {
+    margin-top: 3rem!important;
+}
+
+.infoimagelink:hover img{
+    transform: scale(1.1,1.1);
+    transition: 0.5s;
+}
+
+.infoimagelink img{
+    transition: 0.5s;
+}
+
+.hotlinebtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+}
+
+.hotlinelink{
+    text-align: center;
+}
+
+.hotlinelink a{
+    display: inline-block;
+}
+
+.hotlineimgholdermain img{
+    height: 338px !important;
+}
+
+#feedbackModal .MuiDialog-paperWidthLg, #feedbackModal .MuiFormControl-root, #feedbackModal textarea {
+    width: 100%;
+}
+
+.facilitytable{
+    overflow-x: auto;
+}
+
+.react-bootstrap-table table{
+    width: max-content;
+    /* overflow-x: auto; */
+}
+
+.react-bootstrap-table{
+    width: 100%;
+    overflow: auto;
+}
+
+.react-bootstrap-table thead th{
+    padding: 8px 10px;
+    background-color: #2ca9e0 !important;
+    color: #fff;
+    font-size: 15px;
+    font-family: "Roboto", Sans-serif;
+    font-weight: 300;
+}
+
+.react-bootstrap-table tbody td{
+    padding: 15px !important;
+    font-size: 15px;
+    color: #201A53;
+    font-family: "Roboto", Sans-serif;
+}
+
+.react-bootstrap-table tbody tr:nth-child(even) td{
+    background-color: #FFEAEA !important;
+}
+
+.react-bootstrap-table tbody tr:hover td{
+    background-color:#c1e4f3 !important;
+}
+
+.daftartablemain{
+    padding: 20px;
+    background-color: #fff;
+}
+
+.react-bootstrap-table{
+    padding-top: 20px !important;
+    padding-bottom: 10px !important;
+}
+
+.resetfilter{
+    position: absolute;
+    top: 265px;
+    right: 125px;
+    text-transform: uppercase;
+    color: #2196F3;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.orangeheading{
+    color: #F18C1D;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.redheading{
+    color: #FF0000;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.blueheading{
+    color: #0010FF;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.greenheading{
+    color: #007817;
+    font-family: "Roboto", Sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.headingdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.userlogindivholder{
+    width: 50%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px 40px;
+    border-radius: 4px;
+}
+
+.userlogindivholder .profileformholder input, 
+.userlogindivholder .profileformholder label{
+    font-family: "Roboto", Sans-serif !important;
+}
+
+[data-theme="template1"] .userlogindivholder .profileformholder{
+    border: none !important;
+    padding: 0px !important;
+    box-shadow: none !important;
+}
+
+.profileformholder button{
+    width: 40% !important;
+}
+
+[data-theme="template1"] .profilesubmitbtn.redbtn{
+    background-color: #dd3333 !important;
+    color: #FFFFFF !important;
+    border-color: #dd3333 !important;
+}
+
+[data-theme="template1"] .profilesubmitbtn.bluebtn{
+    background-color: #2aabd2 !important;
+    color: #FFFFFF !important;
+    border-color: #28a4c9 !important;
+}
+
+[data-theme="template1"] form#chat-profile {
+    height: auto !important;
+}
+
+[data-theme="template1"] .fullpage{
+    background-color: transparent !important;
+}
+
+[data-theme="template1"] .newgetinvolvedpage{
+    width: 65% !important;
+    margin: 0 auto;
+    height: calc(100vh - 300px) !important;
+    border: 1px solid #ddd !important;
+    overflow-y: hidden !important;
+    border-radius: 4px !important;
+}
+
+[data-theme="template1"] .newgetinvolvedpage .pagecontentholder{
+    height: auto !important;
+}
+
+[data-theme="template1"] .newgetinvolvedpage .getinfotabsmaindiv {
+    height: calc(100vh - 300px);
+    overflow-y: auto;
+}
+
+[data-theme="template1"] .newregpage{
+    background-color: transparent !important;
+    height: auto !important;
+}
+
+[data-theme="template1"] .getstartedholder .gridcontainer.getstartedsection.onboarding{
+    width: 50% !important;
+    margin: 0 auto !important;
+}
+
+[data-theme="template1"] .selectlangpage .onboardingsliderdivcontent{
+    padding: 20px !important;
+}
+
+[data-theme="template1"] .selectlangpage .onboardingsliderdivcontent {
+    height: calc(100vh - 210px) !important;
+    padding: 20px !important;
+}
+
+.onboarding-page .onboardingslider-container p {
+    margin-left: 5%;
+    background: transparent !important;
+    color: #fff !important;
+    font-family: "Roboto", Sans-serif !important;
+    color: var(--base-dark-color) !important;
+  }
+
+  .MuiSelect-select.MuiSelect-select {
+    font-family: "Roboto", Sans-serif !important;
+  }
+
+  [data-theme="template1"] .newregpage .skipblockbtnorange{
+    font-family: "Roboto", Sans-serif !important;
+    font-weight: 400 !important;
+    background-color: #FF5733 !important;
+    color: #fff !important;
+    padding: 11px 24px !important;
+    text-decoration: none !important;
+    border-radius: 3px !important;
+    font-size: 15px !important;
+    height: 46px !important;
+    width: 200px !important;
+  }
+
+  .laporserviceformpage #surveyform{
+    width: 50%;
+    margin: 0 auto;
+    background: #fff;
+    padding-bottom: 20px !important;
+    border-radius: 5px !important;
+    margin-bottom: 40px !important;
+  }
+
+  [data-theme="template1"] .laporserviceformpage .serviceform .forumlistdivholder.getinvo_inner_questiondiv {
+    /* height: calc(100vh - 440px); */
+}
+
+.laportbservicecasepreviewpage #surveyform{
+    width: 50%;
+    margin: 0 auto;
+    background: #fff;
+    padding-bottom: 20px !important;
+    border-radius: 5px !important;
+    margin-bottom: 40px !important;
+}
+
+[data-theme="template1"] .laportbservicecasepreviewpage .getinvo_inner_questiondiv .infocard{
+    margin-bottom: 0px !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+[data-theme="template1"] .newgetinvolvedpage .getinfotabsmaindiv.responsetabmaindiv .tabcontent{
+    height: calc(100vh - 430px);
+}
+
+.forum-chat-window.services-chat-window{
+    width: 65%;
+    margin: 0 auto;
+}
+
+[data-theme="template1"] .forum-chat-window.services-chat-window .newforumchatpage{
+    background-color: transparent !important;
+}
+
+.forumlistdivholder.userprofileholder{
+    width: 65%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding-bottom: 20px !important;
+}
+
+.userprofile_page .forumlistdivholder.userprofileholder{
+    width: 50%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding-bottom: 20px !important;
+}
+
+.loginbtnholder{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.loginbtnholder a{
+    margin-right: 10px;
+}
+
+.pb-0{
+    padding-bottom: 0px !important;
+}
+
+.loginbtnholder a button{
+    height: 38px !important;
+    width: 100% !important;
+}
+
+.loginbtnholder a button svg{
+    margin-right: 5px !important;
+}
+
+.loginbtnholder{
+    padding-right: 20px;
+}
+
+.MuiInputBase-root , .MuiFormLabel-root{
+    font-family: "Roboto", Sans-serif !important;
+}
+
+.MuiSelect-select.MuiSelect-select{
+    display: flex !important;
+    align-items: center;
+}
+
+[data-theme="template1"] .newregpage .skipblockbtnorange {
+    background-color: #201A53 !important;
+}
+
+.selectlangpage .onboardingsliderdivcontent #registerform .MuiFormControl-root.MuiTextField-root{
+    padding-left: 0px !important;
+}
+
+.newgetconnectedpage{
+    width: 65%;
+    margin: 0 auto;
+}
+
+.newgetconnectedpage .getstartedholder .MuiAppBar-colorPrimary {
+    background-image: none !important;
+    background-color: #FFF6F4 !important;
+    box-shadow: none;
+    background-color: #dbf3ff !important;
+}
+
+.newgetconnectedpage .homesearchbardiv{
+    background-color: #dbf3ff !important;
+}
+
+.newforumchatpage.chatwindow{
+    width: 65%;
+    margin: 0 auto;
+}
+
+.newforumchatpage .bottommenudiv{
+    position: inherit !important;
+}
+
+.newforumchatpage .chatheader.username{
+    margin-bottom: 0px !important;
+    padding: 10px !important;
+    color: #201A53 !important;
+}
+
+.newforumchatpage .bottommenudiv .chatmiddlesection{
+    background-color: #dbf3ff !important;
+}
+
+.newforumchatpage .pagecontentholder{
+    background:linear-gradient(0deg, rgba(32, 102, 219, 0.6), rgba(32, 102, 219, 0.6)), url("../images/img/BG02-scaled.jpg");
+}
+
+.chatDate{
+    background: #201a53 !important;
+    width: fit-content !important;
+    margin: 0 auto !important;
+    padding: 5px !important;
+    border-radius: 16px !important;
+    list-style: none !important;
+    color: #fff !important;
+}
+
+.chatDate span{
+    color: #fff !important;
+}
+
+.mt-30px{
+    margin-top: 30px !important;
+}
+
+.whitebgdiv{
+    background-color: #fff;
+    padding: 20px;
+    padding-bottom: 0px;
+}
+
+[data-theme="template1"] .whitebgdiv .profileformholder {
+    border: 1px solid #fff !important;
+    box-shadow: none !important;
+}
+
+.fpwdlink{
+    display: block;
+    text-align: right;
+    margin-top: 10px;
+    font-size: 14px;
+    text-decoration: underline !important;
+    color: #000 !important;
+    font-weight: 500;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  /* Track */
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+  }
+   
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #888; 
+  }
+  
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555; 
+  }
+
+
+  /* PHone nUmber*/
+
+  .country-code .MuiFormControl-root.MuiTextField-root,
+  .country-code input{
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .country-code{
+    border: 1px solid #ddd;
+    margin-left: 2px !important;
+    width: 100% !important;
+    box-shadow: 8px 8px 20px rgba(6, 13, 48, 0.04);
+    border-radius: 12px;
+}
+
+.getstartedsection .country-code .MuiGrid-root.MuiGrid-item{
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+.language-div{
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-end;
+}
+.language-btn-wrap{
+    position: absolute;
+    right: 90px;
+    top: 20px;
+}
+
+.language-div button.profile-btn{
+    width: 100% !important;
+    height: 38px;
+}
+  .m0-auto{
+    margin: 0 auto !important;
+  }
+
+  @media screen and (max-width: 767px) {
+    .linkbtnredholder{
+        flex-direction: column;
+    }
+
+    #panduanModal .MuiDialogContent-root, #panduanModal .modal-body{
+        padding: 5px;
+    }
+    #panduanModal h2{
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    #panduanModal .ml-50px{
+        margin-left: 0px !important;
+    }
+
+    .leaflettosspage .MuiGrid-grid-xs-11 .pdfdiv,
+    .bukusakupage .MuiGrid-grid-xs-11 .pdfdiv{
+        flex-direction: column;
+    }
+
+    .leaflettosspage .pdfobject-container , .leaflettosspage .pdfdetail,
+    .bukusakupage .pdfobject-container , .bukusakupage .pdfdetail{
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .leaflettosspage .pdfdetail,
+    .bukusakupage .pdfdetail{
+        padding-left: 0px !important;
+    }
+
+    .hotlineimgholdermain  .MuiGrid-item.MuiGrid-grid-xs-4, 
+    .hotlineimgholdermain .MuiGrid-item.MuiGrid-grid-xs-3{
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-basis: 100% !important;
+    }
+
+    .userlogindivholder{
+        width: 80%;
+    }
+
+    .headingdiv p{
+        width: 100%;
+        text-align: center;
+    }
+
+    .headingdiv{
+        flex-direction: column;
+    }
+
+    [data-theme="template1"] .newgetinvolvedpage{
+        width: 90% !important;
+    }
+
+    .forum-chat-window.services-chat-window{
+        width: 90% !important;
+    }
+
+    [data-theme="template1"] .getstartedholder .gridcontainer.getstartedsection.onboarding{
+        width: 90% !important;
+        margin: 0 auto !important;
+    }
+  }
+#profileform .country-code{
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.mr-20px{
+    margin-right: 20px !important;
+}
+
+.pl-5px{
+    padding-left: 5px !important;
+}
+
+.country-option{
+    padding: 10px !important;
+}
+
+.changelangbtn {
+    background-color: #2aabd2 !important;
+    padding: 0px 8px !important;
+    color: #fff !important;
+    border-radius: 3px !important;
+    height: 38px !important;
+    /* margin-right: 20px; */
+    margin-left: 0px !important
+}
+
+.changelangbtn  .MuiListItemText-root .MuiTypography-body1{
+    margin-left: 0px !important
+}
+
+.language-div{
+    margin-top: 20px !important;
+}
+
+.language-div .MuiCollapse-wrapper{
+    background-color: #fff !important;
+}
+
+button.toggle-pw-visibility{
+    width: fit-content !important;
+}

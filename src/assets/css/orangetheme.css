@@ -1,0 +1,2514 @@
+/* Import font */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+.onboardingheaderdiv.homepageheaderdiv.homepageInnderheaderdiv{
+  /* display: none; */
+}
+
+/* Homepage style starts */
+
+.hometopheader .stoptblogoimg{
+  height: 30px !important;
+  width: auto !important;
+  margin-top: 0px !important;
+}
+
+.hometopheader .menuholder .MuiGrid-item{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.hometopheader .menuholder svg{
+  width: 30px;
+  height: 30px;
+  padding-right: 8px;
+}
+
+.gridcontainer.menuholder.searchbardiv{
+  background-color: #FFF6F4;
+    /* margin: 20px !important; */
+    /* width: 90% !important;
+    margin: 0 auto !important;
+    margin-top: 10px !important;
+    border-radius: 20px !important; */
+    padding: 0px 20px;
+}
+.menuholder.searchbardiv.chatpage{
+  padding: 15px 20px;
+}
+
+.gridcontainer.menuholder.searchbardiv p{
+  margin: 0px;
+    font-size: 12px;
+    color: #505050;
+    text-align: left;
+    width: 100%;
+    line-height: 14px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+
+.hometopheader .menuholder.searchbardiv .MuiGrid-item{
+  padding: 8px 5px;
+}
+
+.hometopheader{
+  background-color: #FFF6F4 !important;
+  padding-bottom: 10px;
+}
+
+.getstartedsection .MuiGrid-item{
+  padding: 5px !important;
+}
+
+.getstartedholder .gridcontainer.getstartedsection{
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+}
+
+.getstartedholder{
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.sectiontitlehome{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 19px;
+color: #000;
+margin: 0px;
+}
+
+.newhomepage{
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.viewalltext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+color: #FF6300;
+margin: 0px;
+display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.viewalltext svg{
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.mt-20px{
+  margin-top: 20px;
+}
+
+.mt-15px{
+  margin-top: 15px !important;
+}
+
+.gridcontainer.getstartedsection.mt-15px.getinfolistholder{
+  margin-top: 10px !important;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 99, 0, 0.25);
+}
+
+.getinfolisttitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 16px;
+
+color: #000000;
+display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+  margin-top: 0px;
+  margin-bottom: 5px;
+}
+
+.sourcetext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 9px;
+
+color: #000000;
+}
+
+.taglink{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 8px;
+line-height: 9px;
+background: #FF6300;
+border-radius: 20px;
+color: #FFFFFF !important;
+padding: 2px 6px;
+}
+
+.tagdetailholder{
+  display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tagdetailholder svg{
+  height: 20px;
+  width: 20px;
+  color: #f26432;
+  transform: rotate(90deg);
+}
+
+.sourcedetailholder{
+  display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.likesholder svg{
+  height: 12px;
+  width: 12px;
+  color: #505050;
+    fill: #505050;
+    margin-right: 5px;
+}
+
+.liketext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 12px;
+/* identical to box height */
+
+text-align: justify;
+
+color: #000000;
+}
+
+.likesholder{
+  display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.getinforightcolumn{
+  display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.border-none{
+  border:none !important;
+}
+
+.pagecontentholder{
+  height: calc(100vh - 160px);
+    overflow-y: auto;
+}
+
+.getconnectedholder .gridcontainer.getconnectedsection{
+  width: 96% !important;
+  margin-left: 2% !important;
+  margin-right: 2% !important;
+  padding-top: 10px;
+}
+
+.getconnectedholder{
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.getconnectedsection .MuiGrid-item{
+  padding: 5px !important;
+}
+
+.getconnectedholder{
+  border: 0.25px solid #FF6300;
+    border-radius: 10px;
+    width: 90% !important;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding-top: 5px;
+    padding-bottom: 25px;
+}
+
+.getconnectedrightcolumn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.joinlink{
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  color: #FFFFFF !important;
+  background: #FF6300;
+  border-radius: 3px;
+  padding: 5px 20px;
+}
+
+.getconnectedlistholder{
+  background: #FFF6F4;
+  border-radius: 10px;
+  padding: 5px 20px;
+}
+
+.gridcontainer.getconnectedsection.mt-15px.getconnectedlistholder{
+  margin-top: 10px !important;
+}
+
+.onlinepeople a{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.onlinepeople a svg{
+  width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    fill: #0DC143;
+}
+
+.onlinepeople{
+  margin-top: 8px !important;
+}
+
+.pl-0px{
+  padding-left: 0px !important;
+}
+
+.pr-0px{
+  padding-right: 0px !important;
+}
+
+.hide{
+  display: none !important;
+}
+
+.getstartedholder .gridcontainer.getaccesssection {
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+}
+
+.mapholder{
+  background: #FFFFFF;
+border: 1px solid rgba(80, 80, 80, 0.5);
+height: 300px;
+}
+
+.getaccesslinktag{
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  color: #000000 !important;
+  background: #E2E0E1;
+  border-radius: 20px;
+  padding: 6px 12px;
+  margin-right: 10px;
+}
+
+.accesstaglinkholder{
+  width: 100%;
+    overflow-x: auto;
+    height: 45px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding-bottom: 0px;
+}
+
+.accesstaglinkholder.hometablist {
+  align-items: normal !important;
+}
+
+.hometablist .getaccesslinktag{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+::-webkit-scrollbar {
+  /* height: 0px;             
+  width: 0px;              
+  border: 1px solid #fff;
+  background: transparent; */
+}
+
+.getinvolvedholder .gridcontainer.getinvolvedsection{
+  width: 96% !important;
+  margin-left: 2% !important;
+  margin-right: 2% !important;
+  padding-top: 10px;
+}
+
+
+
+.getinvolvedsection .MuiGrid-item{
+  padding: 5px !important;
+}
+
+.gridcontainer.getinvolvedsection.mt-15px.getinvolvedlistholder{
+  margin-top: 10px !important;
+}
+
+
+
+.getinvolvedholder{
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.getinvolvedholder{
+  border: 0.25px solid #FF6300;
+    border-radius: 10px;
+    width: 90% !important;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding-top: 5px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.getinvolvedrightcolumn{
+  display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.mt-10px{
+  margin-top: 10px !important;
+}
+
+.getinvlinkholder{
+  margin: 0px;
+  width: 100%;
+}
+
+.getinvlinkholder a{
+  display: block;
+    width: -webkit-fill-available;
+    text-align: center;
+}
+
+.botnavmainholder,
+.MuiPaper-root.MuiAppBar-root.MuiAppBar-positionFixed.botnavmainholder.mui-fixed.MuiPaper-elevation4{
+  display: block;
+}
+
+.bottommenudiv{
+  position: fixed;
+  bottom: -5px;
+  width: 100%;
+  background-color: #FFF6F4;
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+
+.botmenulink{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+text-align: center;
+letter-spacing: -0.24px;
+
+color: #000000 !important;
+margin-top: 5px;
+display: -webkit-box;
+-webkit-line-clamp: 1;
+-webkit-box-orient: vertical;
+overflow: hidden;
+
+}
+
+.menuholder .MuiGrid-item{
+  flex-direction: column;
+    display: flex;
+}
+
+.menuholder .MuiGrid-item img{
+  width: 15px;
+  height: 18px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 5px;
+}
+
+.botfabbtn{
+  position: fixed !important;
+    bottom: 160px;
+    right: 10px;
+    background-color: #ff6301 !important;
+    z-index: 900;
+}
+
+.whatsappfabbtn{
+  position: fixed !important;
+  bottom: 90px;
+  right: 10px;
+  background-color: #0cc144 !important;
+  z-index: 900;
+}
+
+/* Homepage style ends */
+
+
+/* Login page  style starts  */
+
+.logintopheader img{
+  width: 251px;
+  height: 260px;
+}
+
+.newloginpage{
+  height: 100vh;
+  background-image: url("../images/loginbg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.loginformtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+color: #000000;
+margin-top: 0px;
+margin-bottom: 14px;
+
+}
+
+.loginformsectionholder .gridcontainer.loginformsection {
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+}
+
+.loginformsectionholder {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.loginformsectionholder .gridcontainer.loginformsection {
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+}
+
+.loginformsection .MuiFormControl-root{
+  width: 100%;
+    margin: 0px;
+    /* background: #fff;
+    box-shadow: 0px 4px 4px rgb(0 0 0 / 25%); */
+}
+
+.loginformsection .MuiFormControl-root .MuiInput-underline:before,
+.loginformsection .MuiFormControl-root .MuiInput-underline:after{
+  border-bottom: none !important;
+}
+
+.loginformsection .MuiFormControl-root .MuiSelect-root.MuiSelect-select{
+  /* padding: 15px 20px; */
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+text-align: left;
+
+color: #FF6300 !important;
+}
+
+.loginformsection .MuiFormControl-root .MuiSelect-icon {
+  top: calc(50% - 12px);
+  color: #f26432;
+  right: 10px;
+  position: absolute;
+  pointer-events: none;
+}
+
+.loginformsection .MuiCheckbox-root svg{
+  background: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    box-shadow: 0px 4px 4px rgb(0 0 0 / 25%);
+    fill: #f26432;
+}
+
+.loginformsection .MuiCheckbox-root{
+  padding: 0px !important;
+}
+
+.accepttext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+
+color: #000000;
+
+}
+
+.accepttextlink{
+  color: #296BCD !important;
+  text-decoration: underline !important;
+  margin-left: 5px;
+}
+
+.loginformsectionholder .getstartedbtn{
+  background: #FF6300;
+    border-radius: 10px;
+    font-family: 'Roboto' !important;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px !important;
+    line-height: 34px;
+    color: #FFFFFF;
+    border: none;
+    box-shadow: none;
+    padding: 3px 24px;
+}
+
+.d-flex{
+  display: flex;
+}
+
+.align-items-center{
+  align-items: center;
+}
+
+.poweredbytext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+
+color: #505050;
+}
+
+.loginformlogoholder img{
+  max-width: 100%;
+  height: auto;
+}
+
+.newloginpage{
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.mt-25px,
+.loginformsectionholder .mt-25px.gridcontainer{
+  margin-top: 25px !important;
+}
+
+.mt-40px{
+  margin-top: 40px !important;
+}
+
+/* Beneficiary Slider page starts */
+
+.newbenfsliderpage{
+  height: 100vh;
+  background-color: #fff;
+}
+
+.benfslidertopheader{
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.benfslidertopheader img{
+  height: 40px !important;
+  width: auto;
+  margin: 0 auto;
+}
+
+.slidertextdesc{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 25px;
+/* or 104% */
+
+text-align: center;
+letter-spacing: -0.24px;
+
+color: #000000;
+}
+
+.sliderimageholder img{
+  margin: 0 auto;
+}
+
+.slick-dots li.slick-active button:before {
+  opacity: 1 !important;
+  color: #f26432 !important;
+}
+
+.newbenfsliderpage .getstartedbtn{
+  background: #FF6300;
+  border-radius: 10px;
+  font-family: 'Roboto' !important;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px !important;
+  line-height: 34px;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: none;
+  padding: 3px 24px;
+
+}
+
+.skiplinkbtn{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 16px;
+margin-left: 18px;
+text-decoration-line: underline !important;
+margin-right: -4%;
+color: #3A312A !important;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.skiplinkbtn svg{
+  font-size: 20px;
+    margin-left: 10px;
+}
+
+.sliderpagecontent{
+  height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+
+/* New Registration page starts */
+
+.newregpage{
+  height: 100vh;
+  background-color: #fff;
+}
+
+.newregpagetopheader{
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.newregpagetopheader img{
+  height: 40px !important;
+  width: auto;
+  margin: 0 auto;
+}
+
+.newregpage .getstartedbtn{
+  background: #FF6300;
+  border-radius: 10px;
+  font-family: 'Roboto' !important;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px !important;
+  line-height: 34px;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: none;
+  padding: 3px 24px;
+
+}
+
+.benfslidertopsection .gridcontainer.progressbarholder{
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+  padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.newregpage .sliderpagecontent {
+  height: calc(100vh - 180px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.regformtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 20px;
+/* or 100% */
+
+letter-spacing: -0.24px;
+margin-top: 0px;
+color: #000000;
+}
+
+.newregpage .MuiFormControl-root.MuiTextField-root{
+  width: 100%;
+}
+
+.newregpage .MuiFormControl-root.MuiTextField-root input{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+text-align: justify;
+
+color: #BBB4B5;
+
+mix-blend-mode: normal;
+}
+
+.img-fluid{
+  max-width: 100%;
+  height: auto;
+}
+
+.user-avatarimg{
+  width: 60px;
+    height: 60px;
+    margin: 0 auto;
+}
+
+.pos-relative{
+  position: relative;
+}
+
+.activecheckmark{
+  position: absolute;
+    top: 20px;
+    right: 10px;
+}
+
+.activecheckmark svg{
+  font-size: 15px;
+    color: #f26432;
+}
+
+.optionvaluediv{
+  background: #FFFFFF;
+border: 1px solid #818181;
+border-radius: 10px;
+margin-bottom: 10px;
+padding-left: 10px;
+    padding-right: 10px;
+    font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+}
+
+.optionvaluediv p{
+  margin-top: 14px;
+    margin-bottom: 14px;
+}
+
+
+.regquestionholderdiv{
+  height: calc(100vh - 280px);
+    overflow-y: auto;
+}
+
+.newregpage .slick-dots{
+  position: fixed;
+    bottom: 120px;
+    margin-left: -7%;
+}
+
+
+/* New Get info page style starts */
+
+.w-95.gridcontainer.menuholder.searchbardiv{
+  width: 95% !important;
+  margin-top: 0px !important;
+}
+
+.newgetinfopage{
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newgetinfopage .hometopheader{
+  padding-top: 16px;
+  padding-bottom: 10px;
+}
+
+.botmenulink.active{
+  color: #FF6300 !important;
+}
+
+.newgetinfopage .getstartedholder .MuiAppBar-colorPrimary {
+  background-image: none !important;
+  background-color: #FFF6F4 !important;
+  box-shadow: none;
+}
+
+.newgetinfopage .getstartedholder .MuiAppBar-colorPrimary .MuiTabs-root{
+  min-height: 38px;
+}
+
+.newgetinfopage .getstartedholder .MuiAppBar-colorPrimary button.MuiButtonBase-root.MuiTab-root{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 500;
+font-size: 15px !important;
+line-height: 23px;
+opacity: 1 !important;
+color: #505050;
+min-height: 38px;
+width: 50% !important;
+}
+
+.newgetinfopage .getstartedholder .MuiAppBar-colorPrimary button.MuiButtonBase-root.MuiTab-root.Mui-selected{
+  color: #FF6300 !important;
+}
+
+.newgetinfopage .getstartedholder .MuiAppBar-colorPrimary .MuiTabs-root .MuiTabs-indicator {
+  background-color: #FF6300 !important;
+}
+
+.newgetinfopage .getstartedholder .gridcontainer.getaccesssection{
+  padding-top: 12px;
+}
+
+.getaccesslinktag.active{
+  background-color: #FF6300 !important;
+  color: #fff !important;
+  pointer-events: none;
+}
+
+.newgetinfopage .getaccesslinktag{
+  color: #fff !important;
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 16px;
+text-align: center;
+display: -webkit-box;
+-webkit-line-clamp: 1;
+-webkit-box-orient: vertical;
+overflow: hidden;
+white-space: nowrap;
+}
+
+.getinfolistsubtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 200;
+font-size: 10px;
+line-height: 12px;
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 5px;
+display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.newgetinfopage .liketext{
+  font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 200;
+    font-size: 8px;
+    line-height: 9px;
+    color: #000000;
+}
+
+.newgetinfopage .gridcontainer.getstartedsection.mt-15px.getinfolistholder {
+  margin-top: 10px !important;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 99, 0, 0.5);
+}
+
+.newgetinfopage .pagecontentholder {
+  height: calc(100vh - 136px);
+  overflow-y: hidden;
+}
+
+.newgetinfopage .getinfotabsmaindiv{
+  height: calc(100vh - 174px);
+  overflow-y: hidden;
+
+}
+
+.newgetinfopage .getinfotabsmaindiv .tabcontent{
+  height: calc(100vh - 242px);
+    overflow-y: auto;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+
+/* New Get Info Detailed page style starts */
+
+.sectiontitleheading{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 23px;
+text-align: left;
+width: 100%;
+color: #000000;
+margin-top: 0px;
+margin-bottom: 0px;
+padding-left: 16px !important;
+}
+
+.align-items-left{
+  align-items: flex-start !important;
+}
+
+.newgetinfodetailedpage .hometopheader {
+  background-color: #FFF6F4;
+  padding-bottom: 11px;
+  padding-top: 11px;
+}
+
+.newgetinfodetailedpage{
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newgetinfodetailedpage .hometopheader .stoptblogoimg {
+  max-width: 100%;
+  height: auto !important;
+}
+
+.newgetinfodetailedpage .hometopheader .sharetext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 200;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+text-align: justify;
+
+color: #000000;
+margin-left: 10px;
+}
+
+.newgetinfodetailedpage .pagecontentholder {
+  height: calc(100vh - 210px);
+  overflow-y: auto;}
+
+  .cardcoverimg{
+    height: 200px;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .newgetinfodetailedpage .getstartedholder {
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+.newgetinfodetailedpage .getinfolisttitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 19px;
+margin-bottom: 10px;
+color: #000000;
+
+}
+
+.newgetinfodetailedpage .sourcetext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+
+color: #505050;
+}
+
+.newgetinfodetailedpage .liketext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 300;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+text-align: justify;
+
+color: #000000;
+}
+
+.newgetinfodetailedpage .postdesc{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+text-align: justify;
+
+color: #505050;
+margin-top: 5px;
+    margin-bottom: 10px;
+
+}
+
+.newgetinfodetailedpage .gridcontainer.getstartedsection.mt-15px.getinfolistholder {
+ 
+  border-bottom: 1px solid rgba(255, 99, 0, 0.5);
+}
+
+.newgetinfodetailedpage .recarticlesection .postdesc{
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 200;
+  font-size: 10px;
+  line-height: 12px;
+  
+  color: #000000;
+  margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.newgetinfodetailedpage .recarticlesection .sourcetext {
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 9px;
+
+color: #000000;
+}
+
+.newgetinfodetailedpage .recarticlesection .liketext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 9px;
+text-align: justify;
+
+color: #000000;
+}
+
+.recarticletitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+
+color: #3A312A;
+margin-top: 0px;
+margin-bottom: 0px;
+}
+
+.commentstitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+text-align: justify;
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 0px;
+}
+
+.chatcommenttext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 300;
+font-size: 14px;
+line-height: 12px;
+/* identical to box height */
+
+text-align: justify;
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 0px;
+background: #FFF6F4;
+    border-radius: 20px;
+    padding: 6px 10px;
+}
+
+.mt-5px{
+  margin-top: 5px !important;
+}
+
+.commentssection .addcommentbtn{
+  background: #FF6300;
+border-radius: 4px;
+font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 400;
+font-size: 14px !important;
+line-height: 17px;
+text-align: center;
+
+color: #FFFFFF;
+width: 100%;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: none;
+}
+
+.postshortdesc{
+  font-size: 12px;
+}
+
+.postdesc p{
+  word-wrap: break-word;
+}
+
+.swipeimg{
+  height: 30px;
+  filter: brightness(0) saturate(100%);
+}
+
+
+.tabcontent{
+  /* height: calc(100vh - 200px); */
+  overflow-x: auto;
+}
+/* New Get Connected page style starts */
+
+.newgetconnectedpage .w-95.gridcontainer.menuholder.searchbardiv{
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
+}
+
+.newgetconnectedpage{
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newgetconnectedpage .hometopheader{
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.newgetconnectedpage .getstartedholder .MuiAppBar-colorPrimary {
+  background-image: none !important;
+  background-color: #FFF6F4 !important;
+  background-color: #dbf3ff !important;
+  box-shadow: none;
+}
+
+.newgetconnectedpage .getstartedholder .MuiAppBar-colorPrimary .MuiTabs-root{
+  min-height: 38px;
+}
+
+.newgetconnectedpage .getstartedholder .MuiAppBar-colorPrimary button.MuiButtonBase-root.MuiTab-root{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 500;
+font-size: 20px !important;
+line-height: 23px;
+opacity: 1 !important;
+color: #505050;
+min-height: 38px;
+
+}
+
+.newgetconnectedpage .getstartedholder .MuiAppBar-colorPrimary button.MuiButtonBase-root.MuiTab-root.Mui-selected{
+  color: #FF6300 !important;
+  color: #00ade9 !important;
+}
+
+.newgetconnectedpage .getstartedholder .MuiAppBar-colorPrimary .MuiTabs-root .MuiTabs-indicator {
+  background-color: #FF6300 !important;
+  background-color: #00ade9 !important;
+}
+
+.newgetconnectedpage .pagecontentholder {
+  height: calc(100vh - 107px);
+  overflow-y: hidden;
+}
+
+.newgetconnectedpage .getinfotabsmaindiv{
+  height: calc(100vh - 180px);
+  overflow-y: auto;
+
+}
+
+.newgetconnectedpage .getinfotabsmaindiv .tabcontent{
+  height: calc(100vh - 215px);
+    overflow-y: auto;
+    padding-bottom: 10px;
+}
+
+.newgetconnectedpage .forumtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500 !important;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+}
+
+.newgetconnectedpage .getstartedholder .gridcontainer.getstartedsection{
+  border: 1px solid #505050;
+    border-radius: 10px;
+    padding: 6px 0px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px !important;
+    min-height: 60px;
+}
+
+.justify-content-center{
+  justify-content: center;
+}
+
+.newgetconnectedpage .forumsubtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 200;
+font-size: 10px;
+line-height: 12px;
+/* identical to box height */
+
+
+color: #000000;
+margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+.align-iteme-center{
+  align-items: center !important;
+}
+
+.newgetconnectedpage .chatcount{
+  font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    color: #FFFFFF;
+    width: 25px;
+    height: 25px;
+    background: #FF6300;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.newgetconnectedpage .getstartedholder .peerchattabmaindiv .gridcontainer.getstartedsection {
+  border:none !important;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.05) !important;
+  border-radius: 0px;
+  padding: 6px 0px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px !important;
+  min-height: 60px;
+}
+
+.peerchatusertitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 21px;
+
+color: #0D0D0D;
+margin-top: 0px;
+margin-bottom: 0px;
+}
+
+.peerchatusersubtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+
+color: #0D0D0D;
+margin-top: 5px;
+margin-bottom: 0px;
+}
+
+.peeruserimg img{
+  height: 46px;
+  width: auto;
+}
+
+.peerchattabmaindiv .chatcount {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 9px;
+  line-height: 11px;
+  color: #FFFFFF;
+  padding: 3px;
+  width: 15px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.peerchatrightdiv{
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.peerchatrightdiv .chattime{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 14px;
+
+color: rgba(255, 99, 0, 0.7);
+margin-bottom: 10px !important;
+margin-top: 0px !important;
+}
+
+.likesholder svg{
+  color: rgba(255, 99, 0, 0.7);
+  fill: rgba(255, 99, 0, 0.7);
+}
+
+.peeruserimg svg{
+  position: relative;
+    top: 30px;
+    right: 15px;
+    width: 15px;
+    height: 15px;
+    fill: #61D804;
+}
+
+.botmenuname span{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 400;
+font-size: 14px !important;
+line-height: 24px;
+/* identical to box height, or 169% */
+
+letter-spacing: -0.284706px;
+
+color: #000000;
+
+}
+
+.bottommenudrawer .MuiPaper-root.MuiDrawer-paper.MuiDrawer-paperAnchorBottom{
+  bottom: 64px;
+    box-shadow: none;
+}
+
+.bottommenudrawer .MuiBackdrop-root{
+  opacity: 0 !important;
+}
+
+.leftmenuname span.MuiTypography-body1{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 400;
+font-size: 14px !important;
+line-height: 14px;
+/* identical to box height */
+
+
+color: #505050;
+}
+
+.leftmenuusername{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+
+color: #FFFFFF;
+}
+
+.leftmenubgorange{
+  background: #FF6300;
+}
+
+.leftmenuusernameholder{
+  height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -11px !important;
+}
+
+.appinfoname{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+/* identical to box height */
+margin-top: 0px;
+margin-bottom: 15px;
+
+color: #505050;
+}
+
+.bottomversionholder{
+  position: fixed;
+  bottom: 0;
+}
+
+.leftmenupowerby{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+/* identical to box height */
+
+
+color: #505050;
+margin-top: 0px;
+margin-bottom: 5px;
+}
+
+.menulistcontainer{
+  height: calc(100vh - 165px);
+    overflow-y: auto;
+}
+
+/* New Forum Chat page style starts */
+
+.orangemenuname{
+  color:  #FF6300;
+}
+
+.newforumchatpage {
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newforumchatpage .hometopheader {
+  background-color: #fff;
+  padding-bottom: 10px; 
+   padding-bottom: 18px; 
+   padding-top: 18px;
+}
+
+.newforumchatpage .hometopheader img{
+  margin-top: 0px;
+    height: 20px;
+    width: 18px;
+    margin-right: 20px;
+}
+
+
+.newforumchatpage .sectiontitleheading.orangemenuname{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  /* display: -webkit-box; */
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.newforumchatpage .pagecontentholder {
+  height: calc(100vh - 133px);
+  overflow-y: auto;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("../images/pattern.jpeg");
+  background:linear-gradient(0deg, rgba(32, 102, 219, 0.6), rgba(32, 102, 219, 0.6)), url("../images/img/BG02-scaled.jpg");
+}
+.newforumchatpage .pagecontentholder.servicechat {
+  height: calc(100vh - 230px);
+  overflow-y: auto;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("../images/pattern.jpeg");
+  background:linear-gradient(0deg, rgba(32, 102, 219, 0.6), rgba(32, 102, 219, 0.6)), url("../images/img/BG02-scaled.jpg");
+}
+
+.newforumchatpage .getstartedholder .singlechatmsgholder.received .gridcontainer.chatmsgholdermaindiv{
+  width: 90% !important;
+    /* margin-left: 5% !important; */
+    /* margin-right: 5% !important; */
+    max-width: 80% !important;
+    margin-bottom: 15px !important;
+}
+
+.newforumchatpage .chatlabel{
+  font-family: 'Roboto';
+  display: flex;
+  align-items: center;
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+margin-top: 0px;
+margin-bottom: 5px;
+
+color: #FF6300;
+}
+
+.newforumchatpage .chattext{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: flex-end;
+margin-top: 0px;
+margin-bottom: 5px;
+color: #715856;
+}
+
+.newforumchatpage .singlechatmsgholder.received .chatdetail{
+  background-color: rgba(255,255,255,0.7);
+  border-radius: 6px;
+}
+
+
+.newforumchatpage .getstartedholder{
+  padding-top: 20px;
+}
+
+
+
+.newforumchatpage  .getstartedholder .singlechatmsgholder.sent .gridcontainer.chatmsgholdermaindiv {
+  width: 70% !important;
+  margin-left: 25% !important;
+  margin-right: 5% !important;
+  max-width: 70% !important;
+  margin-bottom: 15px !important;
+}
+
+.newforumchatpage .singlechatmsgholder.sent .chatdetail {
+  background-color: #FFF6F4;
+  border-radius: 6px;
+  position: relative;
+}
+
+.chatmsgdate{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 14px;
+text-align: center;
+margin-top: 20px;
+margin-bottom: 20px;
+color: #676060;
+}
+
+.newforumchatpage .bottommenudiv .menuholder .MuiGrid-item img{
+  width: 18px;
+  height: 18px;
+  margin-top: 0px;
+}
+
+.newforumchatpage .bottommenudiv .menuholder{
+  padding-top: 10px;
+  padding-bottom: 11px;
+}
+
+.newforumchatpage .bottommenudiv{
+  background-color: #fff;
+}
+
+.newforumchatpage .bottommenudiv .menuholder .chatmiddlesection .MuiGrid-item img{
+  width: 16px;
+  height: 16px;
+}
+
+.chatmiddlesection{
+  background: #FFF6F4;
+    border-radius: 20px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding: 8px;
+}
+
+.chatmiddlesection input{
+  font-family: 'Roboto' !important;
+font-style: normal !important;
+font-weight: 400 !important;
+font-size: 16px !important;
+line-height: 19px !important;
+
+color: #715856 !important;
+padding-top: 0px !important;
+padding-bottom: 0px !important;
+padding-left: 6px !important;
+padding-right: 6px !important;
+}
+
+.newforumchatpage .chatmiddlesection .MuiInput-underline:before,
+.newforumchatpage .chatmiddlesection .MuiInput-underline:after{
+  border-bottom: none !important;
+}
+
+.align-items-start{
+  align-items: flex-start !important;
+}
+
+.popuplink span.MuiTypography-body1{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 400;
+font-size: 14px !important;
+line-height: 24px;
+/* or 169% */
+
+letter-spacing: -0.284706px;
+
+color: #505050;
+}
+
+.popuplist .MuiButtonBase-root.MuiListItem-root{
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.newforumchatpage .hometopheader.userchatheader img{
+  width: 45px;
+  height: 45px;
+}
+
+.newforumchatpage .hometopheader.userchatheader{
+   padding-top: 11px; 
+   padding-bottom: 11px; 
+}
+
+.newforumchatpage.newuserchatpage .pagecontentholder {
+  height: calc(100vh - 141px);
+  overflow-y: auto;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("../images/pattern.jpeg");
+}
+
+.newforumchatpage.newuserchatpage .getstartedholder .singlechatmsgholder.received .gridcontainer.chatmsgholdermaindiv {
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+  max-width: 70% !important;
+  margin-bottom: 25px !important;
+}
+
+.newforumchatpage.newuserchatpage .getstartedholder .singlechatmsgholder.sent .gridcontainer.chatmsgholdermaindiv {
+  margin-bottom: 25px !important;
+}
+
+.botrequestpill{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 16px;
+
+color: #FFFFFF;
+background: #FF6300;
+border-radius: 24px;
+margin-top: 0px;
+    margin-bottom: 0px;
+    width: fit-content;
+    padding: 5px 10px;
+    margin-top: -15px;
+}
+
+
+
+/* New Get Access page style starts */
+
+.newgetaccesspage{
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+  
+}
+
+.newgetaccesspage .menuholder.searchbardiv .MuiGrid-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.newgetaccesspage .menuholder.searchbardiv{
+  margin-top: 12px !important;
+  margin-bottom: 8px !important;
+}
+
+.newgetaccesspage .menuholder.searchbardiv .MuiGrid-item{
+  padding: 5px 5px;
+}
+
+.newgetaccesspage .menuholder svg {
+  width: 20px;
+  height: 20px;
+}
+
+.getaccessmapholder{
+  position: absolute;
+    top: 56px;
+    width: 100vw;
+    height: calc(100vh - 120px);
+    border: none;
+    background-image: url("../images/Map.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  
+}
+
+.pos-relative{
+  position:relative !important;
+}
+
+.zindexten{
+  z-index: 10 !important;
+}
+
+.newgetaccesspage .hometopheader {
+  background-color: #FFF6F4;
+  padding-bottom: 11px;
+  padding-top: 12px;
+}
+
+.newgetaccesspage .getaccesslinktag {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  color: #000000 !important;
+  background: #fff;
+  border-radius: 20px;
+  padding: 6px 12px;
+  margin-right: 10px;
+}
+
+.newgetaccesspage .getaccesslinktag.active {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 14px;
+  color: #fff !important;
+  background: #fff;
+  border-radius: 20px;
+  padding: 6px 12px;
+  margin-right: 10px;
+}
+
+.bottomsheetsectiontitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 23px;
+color: #000000;
+margin-top: 12px;
+margin-bottom: 12px;
+}
+
+.bottomsheetlistdiv{
+  background: #FFF6F4;
+border-radius: 10px;
+margin-bottom: 15px !important;
+}
+
+.gridcontainer.getaccesssection.bottomsheetlistdiv{
+  margin-bottom: 15px !important;
+}
+
+.newgetaccesspage .forumtitle{
+  font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 500 !important;
+    font-size: 16px;
+    line-height: 19px;
+    color: #000000;
+}
+
+.placereview{
+  margin-top: 0px;
+  margin-bottom: 0px;
+  display: flex;
+    align-items: center;
+}
+
+.placereview .textinfo{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 200;
+font-size: 10px;
+line-height: 12px;
+/* identical to box height */
+
+
+color: #000000;
+}
+
+.placereview span{
+  margin-right: 5px;
+}
+
+.placereview span img{
+  margin-right: 3px;
+}
+
+.placeaddress{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 200;
+font-size: 12px;
+line-height: 14px;
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 0px;
+
+}
+
+.mr-10px{
+  margin-right: 10px !important;
+}
+
+.redcolortext{
+  color: #ff0000;
+}
+
+.placedetailsrightdiv{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.placeinfopills{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 600;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+background: #FF6300;
+border-radius: 20px;
+
+color: #FFFFFF !important;
+padding: 6px 10px;
+display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.placeinfopills img{
+  margin-right: 5px;
+}
+
+.placeinfopills:last-child{
+  margin-right: 0px;
+}
+
+.placeinfopillsholder{
+  display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* New Get Involved page style starts */
+
+.newgetinvolvedpage .w-95.gridcontainer.menuholder.searchbardiv{
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
+}
+
+.newgetinvolvedpage{
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newgetinvolvedpage .hometopheader{
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.newgetinvolvedpage .getstartedholder .MuiAppBar-colorPrimary {
+  background-image: none !important;
+  background-color: #FFF6F4 !important;
+  box-shadow: none;
+  background-color: #dbf3ff !important;
+}
+
+.newgetinvolvedpage .getstartedholder .MuiAppBar-colorPrimary .MuiTabs-root{
+  min-height: 38px;
+}
+
+.newgetinvolvedpage .getstartedholder .MuiAppBar-colorPrimary button.MuiButtonBase-root.MuiTab-root{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 600;
+font-size: 18px !important;
+line-height: 23px;
+opacity: 1 !important;
+color: #505050;
+min-height: 38px;
+
+}
+
+.newgetinvolvedpage .getstartedholder .MuiAppBar-colorPrimary button.MuiButtonBase-root.MuiTab-root.Mui-selected{
+  color: #FF6300 !important;
+  color: #00ade9 !important;
+}
+
+.newgetinvolvedpage .getstartedholder .MuiAppBar-colorPrimary .MuiTabs-root .MuiTabs-indicator {
+  background-color: #FF6300 !important;
+  background-color: #00ade9 !important;
+}
+
+.newgetinvolvedpage .pagecontentholder {
+  height: calc(100vh - 107px);
+  overflow-y: hidden;
+}
+
+.newgetinvolvedpage .getinfotabsmaindiv{
+  height: calc(100vh - 145px);
+  overflow-y: hidden;
+
+}
+
+.newgetinvolvedpage .getinfotabsmaindiv .tabcontent{
+  /* height: calc(100vh - 175px); */
+    overflow-y: auto;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+.newgetinvolvedpage .forumtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500 !important;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+}
+
+.newgetinvolvedpage .getstartedholder .gridcontainer.getstartedsection{
+  border: 1px solid #505050;
+    border-radius: 10px;
+    padding: 6px 0px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px !important;
+    min-height: 60px;
+}
+
+.newgetinvolvedpage .forumsubtitle {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 200;
+  font-size: 10px;
+  line-height: 12px;
+  color: #000000;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+
+.caseidtitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 12px;
+/* identical to box height */
+
+display: flex;
+align-items: center;
+
+color: #715856;
+margin-top: 0px;
+margin-bottom: 5px;
+}
+
+.casenametitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 5px;
+}
+
+.casetimedetails{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 12px;
+/* identical to box height */
+
+display: flex;
+align-items: center;
+
+color: #715856;
+margin-top: 0px;
+margin-bottom: 5px;
+}
+
+.casestatus{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 12px;
+/* identical to box height */
+
+display: flex;
+align-items: center;
+
+color: #000;
+
+}
+
+.casestatus.open{
+  color: #0DC143;
+}
+
+.casestatus.closed{
+  color: #FF0000;
+}
+
+.casestatusactionbtn{
+  background: #FF6300;
+border-radius: 3px;
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+
+color: #FFFFFF !important;
+padding: 5px 15px !important;
+}
+
+.newgetinvolvedpage .responsetabmaindiv .tabcontent .gridcontainer.getstartedsection{
+  padding: 6px !important;
+}
+
+.newgetinvolvedpage .getinfotabsmaindiv.responsetabmaindiv .tabcontent {
+  height: calc(100vh - 217px);
+    overflow-y: auto;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.newgetinvolvedpage .selectresponseholder.gridcontainer.getstartedsection{
+  border: none !important;
+  margin-bottom: 5px !important;
+  background: #FFF6F4;
+  background: #dbf3ff;
+border-radius: 20px;
+margin-top: 15px !important;
+padding: 0px !important;
+min-height: auto !important;
+}
+
+.newgetinvolvedpage .selectresponseholder.gridcontainer.getstartedsection .MuiInput-underline:before,
+.newgetinvolvedpage .selectresponseholder.gridcontainer.getstartedsection .MuiInput-underline:after{
+border-bottom: none !important;
+}
+
+.newgetinvolvedpage .selectresponseholder.gridcontainer.getstartedsection .MuiInputBase-input{
+  padding-left: 20px;
+  padding-right: 10px;
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+
+color: #505050;
+}
+
+.newgetinvolvedpage .selectresponseholder.gridcontainer.getstartedsection .MuiSvgIcon-root.MuiSelect-icon{
+  right: 15px;
+}
+
+.MuiMenuItem-root{
+  font-family: 'Roboto' !important;
+}
+
+/* New Get Involved inner page style starts */
+
+.newgetinvolvedinnerpage {
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newgetinvolvedinnerpage .pagecontentholder {
+  height: calc(100vh - 120px);
+  overflow-y: auto;
+}
+
+.newgetinvolvedinnerpage .hometopheader {
+  background-color: #FFF6F4;
+  padding-bottom: 11px;
+  padding-top: 12px;
+}
+
+.getinvolvedinnerpagemaindiv{
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+}
+
+.getinvolvedinnerpageforminfo{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 12px;
+/* identical to box height */
+
+display: flex;
+align-items: center;
+
+color: #715856;
+margin-top: 0px;
+margin-bottom: 10px;
+}
+
+.getinvolvedinnerpagequestiontitle{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 20px;
+/* or 100% */
+
+display: flex;
+align-items: center;
+letter-spacing: -0.24px;
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 10px;
+
+}
+
+.newgetinvolvedinnerpage .optionholderdiv p{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+
+color: #000000;
+background: #FFFFFF;
+border: 1px solid #818181;
+border-radius: 10px;
+margin-top: 0px;
+    margin-bottom: 10px;
+    padding: 14px 7px;
+}
+
+.newgetinvolvedinnerpage .optionholderdiv p.active{
+  background: #FF6300;
+  color: #fff;
+  border: 1px solid #FF6300;
+}
+
+.mediaattachdiv{
+  margin-top: 25px;
+}
+
+.mediaattachdiv p{
+  font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+
+color: #000000;
+margin-top: 0px;
+margin-bottom: 10px;
+
+}
+
+.mediaoptiondiv{
+  display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: #F9F9F9;
+    border: 1px dashed #000000;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.newgetinvolvedinnerpage .actionbtn{
+  background: #FF6300;
+border-radius: 10px;
+font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 700;
+font-size: 20px !important;
+line-height: 34px;
+/* or 172% */
+
+
+
+color: #FFFFFF;
+border: none;
+    box-shadow: none;
+    padding: 3px 24px;
+}
+
+.checkboxsection .MuiCheckbox-root svg {
+  background: #FFFFFF;
+  border: 1px solid #000000;
+border-radius: 2px;
+  
+  fill: #fff;
+}
+
+.checkboxsection .MuiButtonBase-root.MuiIconButton-root.MuiCheckbox-root.Mui-checked svg{
+  fill:#FF6300;
+  border: 1px solid #FF6300;
+}
+
+.checkboxsection .MuiFormControlLabel-root{
+  margin-left: 0px;
+  margin-right: 0px;
+  margin-bottom: 10px;
+}
+
+.newgetinvolvedinnerpage .checkboxsection .MuiFormControlLabel-label{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 400;
+font-size: 14px !important;
+line-height: 16px;
+display: flex;
+align-items: center;
+
+color: #000000;
+}
+
+.newgetinvolvedinnerpage .checkboxsection .MuiFormControl-root{
+  width: 100%;
+}
+
+.newgetinvolvedinnerpage .checkboxsection .MuiIconButton-label svg.MuiSvgIcon-root{
+  width: 18px !important;
+  height: 18px !important;
+}
+
+.checkboxsection{
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+
+/* New Survey Inner page style starts */
+
+.newsurveyinnerpage {
+  background-color: #fff !important;
+  height: calc(100vh - 65px);
+}
+
+.newsurveyinnerpage .hometopheader {
+  background-color: #FFF6F4;
+  padding-bottom: 11px;
+  padding-top: 12px;
+}
+
+.surveyinnerpagemaindiv {
+  width: 90% !important;
+  margin-left: 5% !important;
+  margin-right: 5% !important;
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+}
+
+.newsurveyinnerpage .optionholderdiv p {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  color: #000000;
+  background: #FFFFFF;
+  border: 1px solid #818181;
+  border-radius: 10px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+  padding: 14px 7px;
+}
+
+.newsurveyinnerpage .actionbtn {
+  background: #FF6300;
+  border-radius: 10px;
+  font-family: 'Roboto' !important;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px !important;
+  line-height: 34px;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: none;
+  padding: 3px 24px;
+}
+
+.newsurveyinnerpage .pagecontentholder {
+  height: calc(100vh - 170px);
+    overflow-y: auto;
+}
+
+.newsurveyinnerpage .progressbarholder{
+  width: 90% !important;
+    margin-left: 5% !important;
+    margin-right: 5% !important;
+    padding-top: 20px !important;
+    padding-bottom: 0px !important;
+}
+
+.submitpopup .MuiDialogContent-root{
+  background: #FFF6F4;
+border-radius: 10px;
+padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+.submitpopup .MuiDialogContent-root p{
+  font-family: 'Roboto' !important;
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+
+align-items: center;
+text-align: center;
+
+color: #000000;
+display: block;
+margin-top: 0px;
+margin-bottom: 10px;
+}
+
+button .MuiButton-label{
+  font-family: 'Roboto' !important;
+}
+
+.mb-0px{
+  margin-bottom: 0px !important;
+}
+
+.submitpopup .MuiDialogContent-root button{
+  background: #FF6300;
+    border-radius: 10px;
+    font-family: 'Roboto' !important;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px !important;
+    /* line-height: 34px; */
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 6px 6px;
+    margin: 0 auto;
+    margin-top: 20px !important;
+}
+
+
+body.mobile-frame .bottommenudiv{
+  width: 400px;
+}
+
+body.mobile-frame .newregpage .slick-dots{
+  width: 400px;
+    margin-left: -26px;
+}
+
+body.mobile-frame .getaccessmapholder{
+  width: 400px;
+}
+
+.reporticonactive{
+  width: 20px !important;
+}
