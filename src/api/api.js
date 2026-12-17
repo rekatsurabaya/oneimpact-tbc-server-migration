@@ -2600,16 +2600,13 @@ class DataServices {
   sendWhatsAppMessage(params) {
     let serverKey= null;
     var payload = {
-      // "To": "whatsapp:+6287878993070",
       "To": "whatsapp:" + params.to,
-      // "From": "whatsapp:+14155238886", // uat
-      "From": "whatsapp:+6282210790821", // live
+      "From": "whatsapp:+{replace with number}", // live
       "Body": params.message
       // "Body": 'Hello, there!'
     };
 
-    let url = 'https://api.twilio.com/2010-04-01/Accounts/ACd06ded7428c571f36a10fd412a34b839/Messages.json'; // live
-    // let url = 'https://api.twilio.com/2010-04-01/Accounts/ACff444597aac8e7194d5c30314538cfac/Messages.json'; // uat
+    let url = 'replace with url'; // live
     let headers = {};
     const formData = new FormData()
     Object.keys(payload).forEach((key) => {
@@ -2620,8 +2617,7 @@ class DataServices {
         url,
         formData,
         headers = {     
-          // 'Authorization': 'Basic ' + btoa('ACff444597aac8e7194d5c30314538cfac:76a37402382475a0c8c03953d8a11d49') ,  // uat
-          'Authorization': 'Basic ' + btoa('ACd06ded7428c571f36a10fd412a34b839:88ec19f93e92bff7f1a69e6617b0ed4b') ,  // live
+          'Authorization': 'Basic ' + btoa('replace with auth') ,  // live
           "Content-Type": "application/x-www-form-urlencoded"  
         },
       )
